@@ -1,4 +1,4 @@
-# revo3-103b-spin
+# revo3-heuristic-learning
 
 A **103-byte** controller (weights included, zero neural networks) for 21-DoF dexterous in-hand sphere rotation in MuJoCo on the **BrainCo Revo3** hand.
 
